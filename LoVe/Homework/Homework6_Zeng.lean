@@ -228,6 +228,16 @@ theorem tp_exercise : app (app (fn 3) arg) (app (fn 0) arg) ∶ function 1 := by
     . exact HasType.arg
   done
 
+theorem tp_exercise2 : app (app (fn 3) arg) (app (fn 0) arg) ∶ function 1 := by
+  constructor
+  . constructor
+    . constructor
+    . constructor
+  . constructor
+    . constructor
+    . constructor
+  done
+
 /- Next, we define our language's dynamics. Because we are defining a functional
 language, our small-step semantics specifies transitions between *expressions*,
 not states. As an example, consider the following example in a simple lambda
